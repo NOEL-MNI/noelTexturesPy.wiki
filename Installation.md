@@ -6,6 +6,15 @@ ______
 
 ### Windows 10 Pro/Enterprise/Education
 
+
+______
+
 ### macOS 10.11 or lower
 
+
+______
+
 ### Windows 7/8.1/10 Home
+
+
+______
