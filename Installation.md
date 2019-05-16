@@ -18,15 +18,15 @@ getting started: https://docs.docker.com/docker-for-windows/
 ______
 
 ### macOS 10.11 or lower
-download: https://download.docker.com/mac/stable/Docker.dmg
+download: https://download.docker.com/mac/stable/DockerToolbox.pkg
 
-docker installation: https://docs.docker.com/docker-for-mac/install/
+docker installation: https://docs.docker.com/toolbox/toolbox_install_mac/
 
 ______
 
 ### Windows 7/8.1/10 Home
-download: https://download.docker.com/mac/stable/Docker.dmg
+download: https://download.docker.com/win/stable/DockerToolbox.exe
 
-docker installation: https://docs.docker.com/docker-for-mac/install/
+docker installation: hhttps://docs.docker.com/toolbox/toolbox_install_windows/
 
 ______
