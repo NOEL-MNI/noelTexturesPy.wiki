@@ -8,7 +8,7 @@ getting started:  https://docs.docker.com/docker-for-mac/
 ______
 
 ### Windows 10 Pro/Enterprise/Education
-download: https://download.docker.com/mac/stable/Docker.dmg
+download: https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe
 
 docker installation: https://docs.docker.com/docker-for-windows/install/
 
@@ -27,6 +27,6 @@ ______
 ### Windows 7/8.1/10 Home
 download: https://download.docker.com/win/stable/DockerToolbox.exe
 
-docker installation: hhttps://docs.docker.com/toolbox/toolbox_install_windows/
+docker installation: https://docs.docker.com/toolbox/toolbox_install_windows/
 
 ______
